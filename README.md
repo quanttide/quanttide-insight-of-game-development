@@ -6,7 +6,7 @@
 
 本仓库用于维护量潮游戏研发领域的洞察内容，包括：
 
-- 待补充
+- [intro/index.md](intro/index.md) — 三款游戏玩法对照：love/tycoon/war 的信息差设计与各自取舍
 
 ## 许可
 

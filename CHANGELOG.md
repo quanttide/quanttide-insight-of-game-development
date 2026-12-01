@@ -12,4 +12,5 @@
 
 ### 新增
 
+- `intro/index.md`：三款游戏玩法对照——love/tycoon/war 共用信息差设计，分别落成情感、数字、时间三种压力
 - 仓库初始化：README、CHANGELOG 与许可
